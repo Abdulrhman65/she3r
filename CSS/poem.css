@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    direction: rtl;
+}
+body{
+    font-family: 'Amiri', serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+.dark-mode{
+    background-color: #121212;
+    color: #e0e0e0;
+}
+header{
+    background-color: #898989;
+    color: white;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px 20px;
+    
+}
+.dark-mode header{
+    background-color: #333;
+
+} 
+header h1{
+    font-size: 35px;
+    font-weight: bold;
+}
+header h1 span{
+    color: rgb(217, 190, 38);
+} 
+
+header i{
+    cursor: pointer;
+    font-size: 15px;
+}
+header a {
+    text-decoration: none;
+    color: #e0e0e0;
+}
+#tags{
+    background-color: none;
+    color: #121212;
+    border: solid 2px rgb(217, 190, 38);
+    padding: 10px 15px;
+    border-radius: 25px;
+    margin-top: 18px;
+    font-size: 18px;
+}
+.dark-mode #tags{
+    background-color: none;
+    color: #e0e0e0;
+    border: solid 2px rgb(217, 190, 38);
+}
+
+
+main .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main .container h1{
+    color: rgb(217, 190, 38);
+    margin-top: 18px;
+}
+main #poem-content{
+    background-color: rgb(255, 255, 255);
+    color: #121212;
+    margin-top: 15px;
+    padding: 25px 43px;
+    border-radius: 20px;
+    font-size: 23px;
+    border: solid 3px rgb(217, 190, 38);
+    width: fit-content;
+    min-width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;    
+    transition: .5s;
+    box-shadow: 0 0 10px #333;
+}
+.dark-mode #poem-content{
+    background-color: #333;
+    color: #e0e0e0;
+    box-shadow: 0 0 10px #ddd9d989;
+}
+
+.even-line {
+    padding: 5px 20px;
+    width: 70%;
+    text-align: right;
+}
+.odd-line {
+    padding: 5px 20px;
+    width: 70%;
+    text-align: left;
+}
+.even-line::before {
+    content: "»";
+    margin-left: 10px;
+    color: rgb(217, 190, 38);
+}
+.odd-line::after {
+    content: "«";
+    margin-right: 10px;
+    color: rgb(217, 190, 38);
+}
+
+
+
+/* footer */
+hr{
+    width: 60%;
+    margin: 20px auto 20px auto;
+    border: 1px solid rgb(217, 190, 38);
+}
+
+#foot{
+    width: 100%;
+    margin: 80px auto 0 auto;
+    border: 3px solid rgb(217, 190, 38);
+}
+.foott{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    padding-top: 20px;
+    gap: 20px;
+}
+footer div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+}
+footer div span{
+    color: rgb(217, 190, 38);
+}
+
+
+
+@media screen and (max-width: 480px) {
+    header {
+        flex-direction: row;
+        gap: 5px;
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 10px; 
+    }
+
+    header i {
+        font-size: 10px;
+    }
+
+    main .container h1 {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    main #poem-content {
+        padding: 10px !important; 
+        line-height: 1.5 !important;
+        white-space: nowrap;
+        min-width: unset;
+    }
+    .even-line{
+        font-size: 14px !important;
+        margin: 0;
+        padding: 0;
+    }
+    .odd-line{
+        font-size: 14px !important;
+        margin: 0 ;
+        padding: 0;
+    }
+    h3{
+        font-size: 13px !important;
+    }
+}
+@media screen and (max-width: 768px){
+    header {
+        flex-direction: row;
+        gap: 12px;
+        justify-content: space-around;
+        align-items: center;
+    }
+    header h1 {
+        font-size: 23px;
+    }
+    header i {
+        font-size: 18px;
+    }
+    main .container h1 {
+        font-size: 28px;
+    }
+    main #poem-content {
+        width: 93%;
+        min-width: unset;
+        padding: 15px;
+        font-size: 18px;
+        white-space: nowrap;
+    }
+
+}
+@media screen and (max-width: 1024px){
+    header {
+        flex-direction: row;
+        gap: 12px;
+        justify-content: space-around;
+        align-items: center;
+    }
+    header h1 {
+        font-size: 20px;
+    }
+    header i {
+        font-size: 15px;
+    }
+    main .container h1 {
+        font-size: 28px;
+    }
+    main #poem-content {
+        width: 78%;
+        min-width: unset;
+        padding: 20px;
+        font-size: 18px;
+    }
+    main p{
+        font-size: 22px;
+    }
+
+}
+@media screen and (min-width: 1025px) {
+    header {
+        flex-direction: row;
+        gap: 12px;
+        justify-content: space-around;
+        align-items: center;
+    }
+    header h1 {
+        font-size: 23px;
+    }
+    header i {
+        font-size: 18px;
+    }
+    main .container h1 {
+        font-size: 28px;
+    }
+
+}

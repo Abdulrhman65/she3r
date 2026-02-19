@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    direction: rtl;
+}
+body{
+    font-family: 'Amiri', serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+.dark-mode{
+    background-color: #121212;
+    color: #e0e0e0;
+}
+header{
+    background-color: #898989;
+    color: white;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px 20px;
+    
+}
+.dark-mode header{
+    background-color: #333;
+
+} 
+header h1{
+    font-size: 35px;
+    font-weight: bold;
+}
+header h1 span{
+    color: rgb(217, 190, 38);
+} 
+
+header i{
+    cursor: pointer;
+    font-size: 15px;
+}
+header a {
+    text-decoration: none;
+    color: #e0e0e0;
+}
+
+
+
+
+main{
+    margin-top: 30px;
+    padding: 0 20px;
+    /* height: 1000px; */
+}
+main .poem-cards-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 20px;
+    justify-content: center;
+
+}
+
+main .poem-card{
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: auto;
+    min-width: 450px;
+    transition: all 0.5s ease;
+    height: fit-content;
+}
+.dark-mode main .poem-card{
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+.poem-card-header a{
+    text-decoration: none;
+    color: inherit;
+}
+main .poem-card:hover{
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    scale: calc(1.02);
+}
+.dark-mode .poem-card:hover{
+    box-shadow: 0 0 10px rgba(255,255,255,0.2);
+}
+main .poem-card .poem-card-header{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 15px;
+    justify-content: space-between;
+}
+main .poem-card .fa-heart{
+    font-size: 25px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+main .poem-card .fa-heart:hover{
+    color: rgb(255, 77, 77);
+}
+.loved{
+    color: red;
+}
+main .poem-card .poem-card-header h1{
+    color: rgb(217, 190, 38);
+}
+main .poem-card .poem-card-header h4{
+    font-weight: normal;
+    color: #555;
+    background-color:  rgb(217, 190, 38) ;
+    padding: 3px 18px;
+    border-radius: 20px;
+    width: fit-content;
+    color: #121212;
+}
+main .poem-card .poem-card-body{
+    display: flex;
+    gap: 30px;
+}
+main .poem-card .poem-card-body h3{
+    font-weight: bolder;
+    background-color:  rgb(217, 190, 38) ;
+    padding: 3px 18px;
+    border-radius: 20px;
+    width: fit-content;
+    color: #121212;
+}
+main .poem-card .poem-card-footer{
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+main .poem-card .poem-card-footer i{
+    color: rgb(217, 190, 38);
+}
+main .poem-card-action{
+    margin-top: 15px;
+    direction: ltr;
+}
+main .poem-card .poem-card-action a{
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #121212;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: white;    
+    transition: all 0.3s ease;
+}
+main .poem-card .poem-card-action a:hover{
+    background-color: rgb(217, 190, 38);
+    color: #121212;
+}
+.dark-mode main .poem-card .poem-card-action a{
+    background-color: rgb(255, 255, 255);
+    color: #121212;
+}
+.dark-mode main .poem-card .poem-card-action a:hover{
+    background-color: rgb(217, 190, 38);
+    color: #121212;
+}
+
+
+
+/* footer */
+hr{
+    width: 60%;
+    margin: 20px auto 20px auto;
+    border: 1px solid rgb(217, 190, 38);
+}
+
+#foot{
+    width: 100%;
+    margin: 80px auto 0 auto;
+    border: 3px solid rgb(217, 190, 38);
+}
+.foott{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    padding-top: 20px;
+    gap: 20px;
+}
+footer div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+}
+footer div span{
+    color: rgb(217, 190, 38);
+}
+
+
+@media screen and (max-width: 480px) {
+    header {
+        flex-direction: row;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+    header h1 {
+        font-size: 23px;
+    }
+    header i {
+        font-size: 15px;
+    }
+    main .poem-cards-container{
+        grid-template-columns: 1fr;
+    }
+    main .poem-card {
+    width: 100%;
+
+    }
+    main .poem-card .poem-card-header h1 {
+        font-size: 27px;
+    }
+    
+}  
+@media screen and (max-width: 768px){
+    header {
+        flex-direction: row;
+        gap: 12px;
+        justify-content: space-around;
+        align-items: center;
+    }
+    header h1 {
+        font-size: 23px;
+    }
+    header input[type="text"] {
+        width: 80%;
+        font-size: 15px;
+    }
+    header i {
+        font-size: 18px;
+    }
+    .side-menu {
+        top: 45px;
+        left: 0px;
+        padding: 20px;
+    }
+    main .poem-card {
+        padding: 20px;
+        min-width: 100%;
+    }
+}
+@media screen and (max-width: 1024px){
+    header {
+        flex-direction: row;
+        gap: 12px;
+        justify-content: space-around;
+        align-items: center;
+    }
+    header h1 {
+        font-size: 20px;
+    }
+    header input[type="text"] {
+        width: 80%;
+        font-size: 14px;
+    }
+    header i {
+        font-size: 15px;
+    }
+    .side-menu {
+        top: 45px;
+        left: 10px;
+        padding: 20px;
+    }
+    main .poem-card {
+        padding: 20px;
+        min-width: 100%;
+    }
+}
+@media screen and (min-width: 1025px) {
+    header {
+        flex-direction: row;
+        gap: 12px;
+        justify-content: space-around;
+        align-items: center;
+    }
+    header h1 {
+        font-size: 23px;
+    }
+    header input[type="text"] {
+        width: 80%;
+        font-size: 15px;
+    }
+    header i {
+        font-size: 18px;
+    }
+    .side-menu {
+        top: 45px;
+        left: 4%;
+        padding: 20px;
+    }
+}
